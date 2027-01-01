@@ -1,2 +1,2 @@
-# qubix-downloads
+# Qubix-downloads
 Official QUBIX Android App Download.
