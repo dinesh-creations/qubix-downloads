@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUBIX - Official Download</title>
+<style>
+body {
+  margin: 0;
+  background: #050805;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.container {
+  padding: 65px 20px;
+}
+.logo {
+  color: #39ff75;
+  font-size: 55px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+h2 {
+  font-size: 28px;
+}
+p {
+  color: #aaa;
+  line-height: 1.7;
+}
+.download {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 17px 35px;
+  background: #39ff75;
+  color: #050805;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 12px;
+  font-size: 18px;
+}
+.download:active {
+  transform: scale(.96);
+}
+footer {
+  margin-top: 65px;
+  color: #666;
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">QUBIX</div>
+  <h2>Download Videos Easily.</h2>
+  <p>Your videos. Your downloads.</p>
+  <p>Get the official QUBIX Android app for free.</p>
+
+  <a class="download" href="QUBIX.apk" download>
+    ⬇ DOWNLOAD QUBIX
+  </a>
+
+  <p>Free Android App</p>
+  <footer>
+    © 2027 QUBIX. All Rights Reserved.
+  </footer>
+</div>
+</body>
+</html>
