@@ -1,68 +1,98 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QUBIX - Official Download</title>
+<meta name="description" content="Download the official QUBIX Android app for free.">
+<meta name="theme-color" content="#050805">
 <style>
-body {
-  margin: 0;
-  background: #050805;
-  color: white;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-.container {
-  padding: 65px 20px;
-}
-.logo {
-  color: #39ff75;
-  font-size: 55px;
-  font-weight: bold;
-  letter-spacing: 5px;
-}
-h2 {
-  font-size: 28px;
-}
-p {
-  color: #aaa;
-  line-height: 1.7;
-}
-.download {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 17px 35px;
-  background: #39ff75;
-  color: #050805;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 12px;
-  font-size: 18px;
-}
-.download:active {
-  transform: scale(.96);
-}
-footer {
-  margin-top: 65px;
-  color: #666;
-  font-size: 13px;
-}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #050805;
+    color: #fff;
+    font-family: system-ui, -apple-system, Roboto, Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at 50% 0%, rgba(57,255,117,0.18), transparent 60%);
+  }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 60px 22px 40px; }
+  .logo {
+    font-size: 58px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: #39ff75;
+    text-shadow: 0 0 12px #39ff75, 0 0 30px rgba(57,255,117,0.6);
+  }
+  .tag { margin-top: 10px; color: #9aa79d; font-size: 15px; letter-spacing: 2px; }
+  h1 { margin-top: 34px; font-size: 30px; line-height: 1.25; }
+  h1 span { color: #39ff75; }
+  .sub { margin-top: 12px; color: #aab3ac; line-height: 1.6; }
+  .btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 38px;
+    background: #39ff75;
+    color: #050805;
+    font-weight: 800;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 14px;
+    box-shadow: 0 0 20px rgba(57,255,117,0.55);
+    transition: transform .15s;
+  }
+  .btn:active { transform: scale(.95); }
+  .meta { margin-top: 12px; color: #6f7a72; font-size: 13px; }
+  .cards { margin-top: 44px; display: grid; gap: 14px; }
+  .card {
+    background: #0c130d;
+    border: 1px solid rgba(57,255,117,0.25);
+    border-radius: 16px;
+    padding: 18px;
+    text-align: left;
+  }
+  .card b { color: #39ff75; display: block; margin-bottom: 4px; font-size: 16px; }
+  .card p { color: #aab3ac; font-size: 14px; line-height: 1.5; }
+  h2 { margin-top: 46px; font-size: 22px; }
+  .steps { margin-top: 16px; text-align: left; }
+  .step { display: flex; gap: 14px; align-items: flex-start; margin-top: 14px; }
+  .num {
+    flex: 0 0 34px; height: 34px;
+    border-radius: 50%;
+    background: #39ff75; color: #050805;
+    font-weight: 800; line-height: 34px; text-align: center;
+  }
+  .step p { color: #c9d1cb; font-size: 14px; line-height: 1.5; padding-top: 6px; }
+  footer { margin-top: 50px; color: #5c665f; font-size: 12px; line-height: 1.7; }
 </style>
 </head>
 <body>
-<div class="container">
+<div class="wrap">
   <div class="logo">QUBIX</div>
-  <h2>Download Videos Easily.</h2>
-  <p>Your videos. Your downloads.</p>
-  <p>Get the official QUBIX Android app for free.</p>
+  <div class="tag">YOUR VIDEOS. YOUR DOWNLOADS.</div>
 
-  <a class="download" href="QUBIX.apk" download>
-    ⬇ DOWNLOAD QUBIX
-  </a>
+  <h1>Download videos <span>easily</span>.</h1>
+  <p class="sub">Paste a link, tap download, done. Get the official QUBIX Android app for free.</p>
 
-  <p>Free Android App</p>
+  <a class="btn" href="Qubix_release.apk" download>&#11015; DOWNLOAD QUBIX</a>
+  <div class="meta">Free &middot; Android &middot; About 2 MB</div>
+
+  <div class="cards">
+    <div class="card"><b>Fast</b><p>Paste a video link and get your download in seconds.</p></div>
+    <div class="card"><b>Simple</b><p>Clean black and neon design. No confusing menus.</p></div>
+    <div class="card"><b>Free</b><p>No sign up. No payment. Just download and use.</p></div>
+  </div>
+
+  <h2>How to install</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><p>Tap DOWNLOAD QUBIX and let the APK file finish downloading.</p></div>
+    <div class="step"><div class="num">2</div><p>Open the file. If Android asks, allow "Install unknown apps" for your browser.</p></div>
+    <div class="step"><div class="num">3</div><p>Tap Install, then open QUBIX and paste your video link.</p></div>
+  </div>
+
   <footer>
-    © 2027 QUBIX. All Rights Reserved.
+    &copy; 2027 QUBIX by Dinesh Creations. All rights reserved.<br>
+    QUBIX is not affiliated with Instagram or Meta. Download only content you have the right to save.
   </footer>
 </div>
 </body>
