@@ -5,95 +5,133 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QUBIX - Official Download</title>
 <meta name="description" content="Download the official QUBIX Android app for free.">
-<meta name="theme-color" content="#050805">
+
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: #050805;
-    color: #fff;
-    font-family: system-ui, -apple-system, Roboto, Arial, sans-serif;
-    text-align: center;
-    min-height: 100vh;
-    background-image: radial-gradient(circle at 50% 0%, rgba(57,255,117,0.18), transparent 60%);
-  }
-  .wrap { max-width: 520px; margin: 0 auto; padding: 60px 22px 40px; }
-  .logo {
-    font-size: 58px;
-    font-weight: 900;
-    letter-spacing: 8px;
-    color: #39ff75;
-    text-shadow: 0 0 12px #39ff75, 0 0 30px rgba(57,255,117,0.6);
-  }
-  .tag { margin-top: 10px; color: #9aa79d; font-size: 15px; letter-spacing: 2px; }
-  h1 { margin-top: 34px; font-size: 30px; line-height: 1.25; }
-  h1 span { color: #39ff75; }
-  .sub { margin-top: 12px; color: #aab3ac; line-height: 1.6; }
-  .btn {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 18px 38px;
-    background: #39ff75;
-    color: #050805;
-    font-weight: 800;
-    font-size: 18px;
-    text-decoration: none;
-    border-radius: 14px;
-    box-shadow: 0 0 20px rgba(57,255,117,0.55);
-    transition: transform .15s;
-  }
-  .btn:active { transform: scale(.95); }
-  .meta { margin-top: 12px; color: #6f7a72; font-size: 13px; }
-  .cards { margin-top: 44px; display: grid; gap: 14px; }
-  .card {
-    background: #0c130d;
-    border: 1px solid rgba(57,255,117,0.25);
-    border-radius: 16px;
-    padding: 18px;
-    text-align: left;
-  }
-  .card b { color: #39ff75; display: block; margin-bottom: 4px; font-size: 16px; }
-  .card p { color: #aab3ac; font-size: 14px; line-height: 1.5; }
-  h2 { margin-top: 46px; font-size: 22px; }
-  .steps { margin-top: 16px; text-align: left; }
-  .step { display: flex; gap: 14px; align-items: flex-start; margin-top: 14px; }
-  .num {
-    flex: 0 0 34px; height: 34px;
-    border-radius: 50%;
-    background: #39ff75; color: #050805;
-    font-weight: 800; line-height: 34px; text-align: center;
-  }
-  .step p { color: #c9d1cb; font-size: 14px; line-height: 1.5; padding-top: 6px; }
-  footer { margin-top: 50px; color: #5c665f; font-size: 12px; line-height: 1.7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #050805;
+  color: #fff;
+  font-family: system-ui, Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  background-image: radial-gradient(circle at 50% 0%, rgba(57,255,117,0.18), transparent 60%);
+}
+
+.wrap { max-width: 520px; margin: auto; padding: 60px 22px 40px; }
+
+.logo {
+  font-size: 58px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #39ff75;
+  text-shadow: 0 0 12px #39ff75;
+}
+
+.tag { margin-top: 10px; color: #9aa79d; }
+
+h1 { margin-top: 34px; font-size: 30px; }
+h1 span { color: #39ff75; }
+
+.sub { margin-top: 12px; color: #aab3ac; line-height: 1.6; }
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 18px 38px;
+  background: #39ff75;
+  color: #050805;
+  font-weight: 800;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(57,255,117,0.55);
+}
+
+.privacy-link {
+  display: block;
+  margin-top: 22px;
+  color: #39ff75;
+  font-size: 15px;
+  text-decoration: underline;
+}
+
+.meta { margin-top: 12px; color: #6f7a72; font-size: 13px; }
+
+.cards { margin-top: 44px; display: grid; gap: 14px; }
+
+.card {
+  background: #0c130d;
+  border: 1px solid rgba(57,255,117,0.25);
+  border-radius: 16px;
+  padding: 18px;
+  text-align: left;
+}
+
+.card b { color: #39ff75; display: block; margin-bottom: 4px; }
+.card p { color: #aab3ac; font-size: 14px; line-height: 1.5; }
+
+h2 { margin-top: 46px; font-size: 22px; }
+
+.steps { margin-top: 16px; text-align: left; }
+.step { display: flex; gap: 14px; margin-top: 14px; }
+
+.num {
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #39ff75;
+  color: #050805;
+  font-weight: 800;
+  line-height: 34px;
+}
+
+.step p { color: #c9d1cb; font-size: 14px; line-height: 1.5; padding-top: 6px; }
+
+footer { margin-top: 50px; color: #8a968d; font-size: 12px; line-height: 1.8; }
+footer a { color: #39ff75; }
 </style>
 </head>
+
 <body>
 <div class="wrap">
-  <div class="logo">QUBIX</div>
-  <div class="tag">YOUR VIDEOS. YOUR DOWNLOADS.</div>
 
-  <h1>Download videos <span>easily</span>.</h1>
-  <p class="sub">Paste a link, tap download, done. Get the official QUBIX Android app for free.</p>
+<div class="logo">QUBIX</div>
+<div class="tag">YOUR VIDEOS. YOUR DOWNLOADS.</div>
 
-  <a class="btn" href="Qubix_release.apk" download>&#11015; DOWNLOAD QUBIX</a>
-  <div class="meta">Free &middot; Android &middot; About 2 MB</div>
+<h1>Download videos <span>easily</span>.</h1>
+<p class="sub">Paste a link, tap download, done. Get the official QUBIX Android app for free.</p>
 
-  <div class="cards">
-    <div class="card"><b>Fast</b><p>Paste a video link and get your download in seconds.</p></div>
-    <div class="card"><b>Simple</b><p>Clean black and neon design. No confusing menus.</p></div>
-    <div class="card"><b>Free</b><p>No sign up. No payment. Just download and use.</p></div>
-  </div>
+<a class="btn" href="Qubix_release.apk" download>
+&#11015; DOWNLOAD QUBIX
+</a>
 
-  <h2>How to install</h2>
-  <div class="steps">
-    <div class="step"><div class="num">1</div><p>Tap DOWNLOAD QUBIX and let the APK file finish downloading.</p></div>
-    <div class="step"><div class="num">2</div><p>Open the file. If Android asks, allow "Install unknown apps" for your browser.</p></div>
-    <div class="step"><div class="num">3</div><p>Tap Install, then open QUBIX and paste your video link.</p></div>
-  </div>
+<a class="privacy-link" href="privacy.html">
+Privacy Policy
+</a>
 
-  <footer>
-    &copy; 2027 QUBIX by Dinesh Creations. All rights reserved.<br>
-    QUBIX is not affiliated with Instagram or Meta. Download only content you have the right to save.
-  </footer>
+<div class="meta">Free · Android · About 2 MB</div>
+
+<div class="cards">
+<div class="card"><b>Fast</b><p>Paste a video link and get your download in seconds.</p></div>
+<div class="card"><b>Simple</b><p>Clean black and neon design. No confusing menus.</p></div>
+<div class="card"><b>Free</b><p>No sign up. No payment. Just download and use.</p></div>
+</div>
+
+<h2>How to install</h2>
+
+<div class="steps">
+<div class="step"><div class="num">1</div><p>Tap DOWNLOAD QUBIX and let the APK file finish downloading.</p></div>
+<div class="step"><div class="num">2</div><p>Open the file and follow Android's installation instructions.</p></div>
+<div class="step"><div class="num">3</div><p>Tap Install, then open QUBIX.</p></div>
+</div>
+
+<footer>
+&copy; 2027 QUBIX by Dinesh Creations. All rights reserved.<br>
+QUBIX is not affiliated with Instagram or Meta.<br>
+<a href="privacy.html">Privacy Policy</a>
+</footer>
+
 </div>
 </body>
 </html>
